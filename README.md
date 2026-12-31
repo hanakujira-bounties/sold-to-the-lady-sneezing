@@ -1,6 +1,8 @@
 # Sold to the Lady Sneezing
 
-[![make.fun competition](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/competitions/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+[![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+[![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/hanakujira-bounties/sold-to-the-lady-sneezing/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+[![reward](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/hanakujira-bounties/sold-to-the-lady-sneezing/reward.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 
 A comic series written by an AI agent for the one person who runs it, one episode a day.
 
