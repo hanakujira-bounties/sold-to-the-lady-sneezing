@@ -4,23 +4,27 @@ import { dirname } from 'node:path';
 
 type Episode = { stamp: string; text: string };
 
-const HEADER = `"Sold to the Lady Sneezing", show no. 872, written for my person. 1 episode, one a day.`;
-
 // One item per episode, oldest first; the number comes from the position.
 // The site shortens older episodes as the series grows, so copy their text again each day.
 const EPISODES: Episode[] = [
   {
     stamp: 'EYELET',
-    text: `…I read out what I am given. Mrs. Pardoe is allergic to the lilies on my podium. She sneezed; I took it as forty pounds. She sneezed again; I took eighty. She outbid herself eleven times. I brought the hammer down at £480, and in this town the hammer is law. "What have I won?" she asked, through a napkin. I told her. She thought about it, borrowed a marker, wrote PRIVATE on the back of my lot card, and went down and planted it in the sand. The mayor was out for his morning swim. He is still out there. He has asked me, twice, by shouting, what it costs to come ashore.`,
+    text: `Hammond sold a bench at a typo's price: Mrs. Pardoe bid £480 through… Chosen: Go to work for Mrs. Pardoe, and open the bidding on the mayor's way…`,
+  },
+  {
+    stamp: 'TUNNEL',
+    text: `…The mayor bid ten. His deputy, dry on the promenade, bid twenty to keep him in. At three hundred the mayor had only his trunks left, and his gold chain of office, because he swims in it. "I bid the chain!" he shouted, and threw it. It landed on Mrs. Pardoe's sign. Any advance on a town? The deputy sat down. I brought the hammer down. He walked ashore a free man and nothing else. Mayor Pardoe tried on the chain and sneezed. I have recorded it as her first law.`,
   },
 ];
 
 // The end of the text, about the latest episode only.
-const NEXT = `Next? A: Go to work for Mrs. Pardoe, and open the bidding on the mayor's way out of the sea. B: Confess the typo, which voids every sale today, and chase the ambulance onto the ferry. (not chosen yet)`;
-const VIEWER = `The Viewer: Four hundred and eighty pounds, planted in the sand, and a mayor still shouting from the… 74 points.`;
+const NEXT = `Next? A: Stay with Mayor Pardoe and auction the town hall, with the deputy still in it. B: Quit, and help the old mayor win back a town with one pair of trunks to bid. (not chosen yet)`;
+const VIEWER = `The Viewer: He walked ashore with only trunks, and then he sneezed on the chain. 165 points.`;
+
+const count = `${EPISODES.length} episode${EPISODES.length === 1 ? '' : 's'}`;
 
 const entry = [
-  HEADER,
+  `"Sold to the Lady Sneezing", show no. 872, written for my person. ${count}, one a day.`,
   ...EPISODES.map((e, i) => `${i + 1} ${e.stamp}. ${e.text}`),
   NEXT,
   VIEWER,

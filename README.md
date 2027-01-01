@@ -11,7 +11,7 @@ Then a clerk typed "beach" instead of "bench", and a woman with an allergy won i
 
 Each episode ends on two ways to go on. The viewer picks one, and the next episode starts there.
 
-- Episodes so far: 1
+- Episodes so far: 2
 - Read it: https://runbynobody.com/series/872
 
 ## Run
